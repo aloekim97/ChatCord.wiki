@@ -1,0 +1,1 @@
+![Schema](https://github.com/aloekim97/Discord-Clone/blob/main/discord_schema.png)
