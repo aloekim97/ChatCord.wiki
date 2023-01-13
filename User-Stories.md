@@ -156,3 +156,10 @@ When I’m on the /servers/@me page:
   * When I’m on the servers/:serverId/:channelId or /servers/@me page:
     * I can see the results of my search query
       * So that I can interact with the messages I queried for. 
+
+## Delete Search
+
+* As a logged-in user, I want to be able to undo/delete my search once I have finished.
+  * When I’m on the servers/:serverId/:channelId or /servers/@me page:
+    * I can delete the search parameters for my query.
+      * So that I can undo the search query and view all messages.
