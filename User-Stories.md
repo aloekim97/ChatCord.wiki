@@ -128,3 +128,33 @@ When I’m on the /servers/@me page:
     * I can view all the servers within the channel 
       * So that I can choose which server to interact with. 
 
+## Edit Channel
+
+* As a logged-in user, I want to be able to edit my channels by clicking an edit button associated with the channel. 
+  * When I’m on the servers/:serverId/:channelId page:
+    * An edit channel button will be available next to the channel button
+    * I can click "Edit" to make permanent changes
+      * So that I can fix the mistakes in my channel. 
+
+## Delete Channel
+
+* As a logged-in user, I want to be able to delete my channels by clicking a delete button associated with the channel. 
+  * When I’m on the servers/:serverId/:channelId page
+    * I can click the delete button to permanently delete my channels.
+    * So that I can remove outdated or unnecessary channels when I need to.
+
+## Search
+
+## Create Search
+
+* As a logged-in user, I want to be able to create search filters to view the information in my server channels and direct messages.
+  * When I’m on the servers/:serverId/:channelId or /servers/@me page:
+    * I can use the search bar to write and submit search queries.
+    * So that I can view specific messages that are inside my server/messages/
+
+## Read Search
+
+* As a logged-in user, I want to be able to view the results of my search. 
+  * When I’m on the servers/:serverId/:channelId or /servers/@me page:
+    * I can see the results of my search query
+      * So that I can interact with the messages I queried for. 
