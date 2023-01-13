@@ -1,6 +1,4 @@
-# User Stories
-
-## Users
+# Users
 
 ## Sign Up
 
@@ -41,7 +39,7 @@ When I enter invalid data on the sign-up form
   * When refreshing the page or traveling to other pages
     * I will not appear to be logged in 
 
-## Servers
+# Servers
 
 ## Create Servers
 
@@ -73,7 +71,7 @@ When I’m on the /servers/@me page:
     * I can click the delete button to permanently delete my servers.
       * So that I can remove outdated or unnecessary channels when I need to. 
 
-## Messages
+# Messages
 
 ## Read Messages
 
@@ -92,7 +90,7 @@ When I’m on the /servers/@me page:
 * As a logged-in user, I want to be able to delete messages I have sent.
   * Logged in users are able to delete messages that they have sent.
 
-## Pinned Messages
+# Pinned Messages
 
 ## Read Pinned Messages
 
@@ -109,7 +107,7 @@ When I’m on the /servers/@me page:
 * Owners or admins will be allowed to remove the messages that were pinned to a channel
   * Owners/Admins will be allowed to remove pinned messages.
 
-## Channels
+# Channels
 
 ## Create Channel
 
@@ -143,7 +141,7 @@ When I’m on the /servers/@me page:
     * I can click the delete button to permanently delete my channels.
     * So that I can remove outdated or unnecessary channels when I need to.
 
-## Search
+# Search
 
 ## Create Search
 
